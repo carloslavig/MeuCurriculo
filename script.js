@@ -57,9 +57,12 @@ const translations = {
 
     // PROJECTS
     'proj.title':    'Projetos',
-    'proj.p1.title': 'Jogos em Scratch',
-    'proj.p1.desc':  'Desenvolvimento de jogos utilizando lógica de programação em ambiente visual (low-code), com foco em aprendizado e interatividade.',
-    'proj.p1.tag1':  'Lógica',
+    'proj.p1.title': 'Segurança Digital',
+    'proj.p1.desc':  'Site educativo bilíngue (PT/EN) sobre engenharia social e golpes digitais, com seções de prevenção, checklist interativo e suporte a vítimas. Desenvolvido como atividade extensionista.',
+    'proj.p1.tag1':  'Bilíngue',
+    'proj.p2.title': 'Jogos em Scratch',
+    'proj.p2.desc':  'Desenvolvimento de jogos utilizando lógica de programação em ambiente visual (low-code), com foco em aprendizado e interatividade.',
+    'proj.p2.tag1':  'Lógica',
     'proj.soon':     'Mais projetos em breve…',
 
     // CONTACT
@@ -126,9 +129,12 @@ const translations = {
 
     // PROJECTS
     'proj.title':    'Projects',
-    'proj.p1.title': 'Scratch Games',
-    'proj.p1.desc':  'Game development using programming logic in a visual (low-code) environment, focused on learning and interactivity.',
-    'proj.p1.tag1':  'Logic',
+    'proj.p1.title': 'Digital Security',
+    'proj.p1.desc':  'Bilingual educational website (PT/EN) about social engineering and digital scams, featuring prevention guides, an interactive checklist, and victim support resources. Built as a community outreach project.',
+    'proj.p1.tag1':  'Bilingual',
+    'proj.p2.title': 'Scratch Games',
+    'proj.p2.desc':  'Game development using programming logic in a visual (low-code) environment, focused on learning and interactivity.',
+    'proj.p2.tag1':  'Logic',
     'proj.soon':     'More projects coming soon…',
 
     // CONTACT
