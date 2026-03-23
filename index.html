@@ -15,28 +15,34 @@
   <nav class="nav" id="nav">
     <div class="nav__logo">CL<span class="dot">.</span></div>
     <ul class="nav__links">
-      <li><a href="#sobre">Sobre</a></li>
-      <li><a href="#experiencia">Experiência</a></li>
-      <li><a href="#educacao">Educação</a></li>
+      <li><a href="#sobre"       data-i18n="nav.about">Sobre</a></li>
+      <li><a href="#experiencia" data-i18n="nav.experience">Experiência</a></li>
+      <li><a href="#educacao"    data-i18n="nav.education">Educação</a></li>
       <li><a href="#habilidades">Skills</a></li>
-      <li><a href="#projetos">Projetos</a></li>
-      <li><a href="#contato" class="nav__cta">Contato</a></li>
+      <li><a href="#projetos"    data-i18n="nav.projects">Projetos</a></li>
+      <li><a href="#contato" class="nav__cta" data-i18n="nav.contact">Contato</a></li>
     </ul>
-    <button class="nav__hamburger" id="hamburger" aria-label="Menu">
-      <span></span><span></span><span></span>
-    </button>
+    <div class="nav__right">
+      <button class="lang-toggle" id="langToggle" aria-label="Switch language">
+        <span class="lang-toggle__label" id="langLabel">EN</span>
+        <span class="lang-toggle__flag"  id="langFlag">🇺🇸</span>
+      </button>
+      <button class="nav__hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
   </nav>
 
   <!-- HERO -->
   <section class="hero" id="hero">
     <div class="hero__bg-text" aria-hidden="true">DEV</div>
     <div class="hero__content">
-      <p class="hero__tag">Desenvolvedor de Software</p>
+      <p class="hero__tag" data-i18n="hero.tag">Desenvolvedor de Software</p>
       <h1 class="hero__name">Carlos<br/><em>Lavigne</em></h1>
-      <p class="hero__sub">Back-end &amp; Full Stack Júnior</p>
+      <p class="hero__sub" data-i18n="hero.sub">Back-end &amp; Full Stack Júnior</p>
       <div class="hero__actions">
-        <a href="#contato" class="btn btn--primary">Entre em contato</a>
-        <a href="#sobre" class="btn btn--ghost">Ver currículo</a>
+        <a href="#contato" class="btn btn--primary" data-i18n="hero.cta1">Entre em contato</a>
+        <a href="#sobre"   class="btn btn--ghost"   data-i18n="hero.cta2">Ver currículo</a>
       </div>
     </div>
     <div class="hero__scroll" aria-hidden="true">
@@ -50,25 +56,25 @@
     <div class="container">
       <div class="section__header">
         <span class="section__number">01</span>
-        <h2 class="section__title">Sobre mim</h2>
+        <h2 class="section__title" data-i18n="about.title">Sobre mim</h2>
       </div>
       <div class="sobre__grid">
         <div class="sobre__text">
-          <p class="sobre__lead">Sou desenvolvedor em formação, cursando <strong>Engenharia de Software</strong>, com experiência em suporte técnico bilíngue e desenvolvimento de aplicações.</p>
-          <p>Tenho foco em <strong>desenvolvimento back-end</strong>, utilizando tecnologias como <strong>Java</strong>, <strong>Node.js</strong> e <strong>Python</strong>, e experiência na resolução de problemas e análise de sistemas em ambiente real. Busco minha primeira oportunidade na área para aplicar meus conhecimentos, contribuir com o time e evoluir de forma consistente na carreira.</p>
+          <p class="sobre__lead" data-i18n-html="about.lead">Sou desenvolvedor em formação, cursando <strong>Engenharia de Software</strong>, com experiência em suporte técnico bilíngue e desenvolvimento de aplicações.</p>
+          <p data-i18n-html="about.body">Tenho foco em <strong>desenvolvimento back-end</strong>, utilizando tecnologias como <strong>Java</strong>, <strong>Node.js</strong> e <strong>Python</strong>, e experiência na resolução de problemas e análise de sistemas em ambiente real. Busco minha primeira oportunidade na área para aplicar meus conhecimentos, contribuir com o time e evoluir de forma consistente na carreira.</p>
         </div>
         <div class="sobre__facts">
           <div class="fact-card">
             <span class="fact-card__num">2+</span>
-            <span class="fact-card__label">Anos em suporte técnico</span>
+            <span class="fact-card__label" data-i18n="about.fact1">Anos em suporte técnico</span>
           </div>
           <div class="fact-card">
             <span class="fact-card__num">3</span>
-            <span class="fact-card__label">Formações acadêmicas</span>
+            <span class="fact-card__label" data-i18n="about.fact2">Formações acadêmicas</span>
           </div>
           <div class="fact-card">
             <span class="fact-card__num">Pt / En</span>
-            <span class="fact-card__label">Bilíngue</span>
+            <span class="fact-card__label" data-i18n="about.fact3">Bilíngue</span>
           </div>
         </div>
       </div>
@@ -80,7 +86,7 @@
     <div class="container">
       <div class="section__header">
         <span class="section__number">02</span>
-        <h2 class="section__title">Experiência</h2>
+        <h2 class="section__title" data-i18n="exp.title">Experiência</h2>
       </div>
       <div class="timeline">
 
@@ -88,12 +94,12 @@
           <div class="timeline__dot"></div>
           <div class="timeline__body">
             <div class="timeline__meta">
-              <span class="timeline__period">2024 — Atual</span>
-              <span class="timeline__badge timeline__badge--active">Atual</span>
+              <span class="timeline__period" data-i18n="exp.job1.period">2024 — Atual</span>
+              <span class="timeline__badge timeline__badge--active" data-i18n="exp.job1.badge">Atual</span>
             </div>
-            <h3 class="timeline__role">Analista de Suporte Técnico Bilíngue</h3>
+            <h3 class="timeline__role" data-i18n="exp.job1.role">Analista de Suporte Técnico Bilíngue</h3>
             <p class="timeline__company">Foundever</p>
-            <p class="timeline__desc">Atuo no suporte técnico para uma plataforma de hospedagens, auxiliando usuários na resolução de problemas, análise de sistemas e comunicação eficiente em inglês e português.</p>
+            <p class="timeline__desc" data-i18n="exp.job1.desc">Atuo no suporte técnico para uma plataforma de hospedagens, auxiliando usuários na resolução de problemas, análise de sistemas e comunicação eficiente em inglês e português.</p>
           </div>
         </div>
 
@@ -101,11 +107,11 @@
           <div class="timeline__dot"></div>
           <div class="timeline__body">
             <div class="timeline__meta">
-              <span class="timeline__period">Mar/2016 — Mai/2016</span>
+              <span class="timeline__period">Mar/2016 — May/2016</span>
             </div>
-            <h3 class="timeline__role">Estagiário em Desenvolvimento de Software</h3>
+            <h3 class="timeline__role" data-i18n="exp.job2.role">Estagiário em Desenvolvimento de Software</h3>
             <p class="timeline__company">Intellisys Ltda</p>
-            <p class="timeline__desc">Desenvolvimento de aplicações utilizando a ferramenta WinDev, além de suporte em manutenção de sistemas e correção de falhas.</p>
+            <p class="timeline__desc" data-i18n="exp.job2.desc">Desenvolvimento de aplicações utilizando a ferramenta WinDev, além de suporte em manutenção de sistemas e correção de falhas.</p>
           </div>
         </div>
 
@@ -118,7 +124,7 @@
     <div class="container">
       <div class="section__header">
         <span class="section__number">03</span>
-        <h2 class="section__title">Educação</h2>
+        <h2 class="section__title" data-i18n="edu.title">Educação</h2>
       </div>
       <div class="edu__grid">
 
@@ -126,9 +132,9 @@
           <div class="edu__icon">🎓</div>
           <div class="edu__info">
             <p class="edu__period">2024 — 2027</p>
-            <h3 class="edu__degree">Engenharia de Software</h3>
+            <h3 class="edu__degree" data-i18n="edu.deg1">Engenharia de Software</h3>
             <p class="edu__school">Gran Faculdade</p>
-            <span class="edu__status edu__status--ongoing">Em andamento</span>
+            <span class="edu__status edu__status--ongoing" data-i18n="edu.ongoing">Em andamento</span>
           </div>
         </div>
 
@@ -136,9 +142,9 @@
           <div class="edu__icon">📚</div>
           <div class="edu__info">
             <p class="edu__period">2019 — 2022</p>
-            <h3 class="edu__degree">Relações Internacionais</h3>
+            <h3 class="edu__degree" data-i18n="edu.deg2">Relações Internacionais</h3>
             <p class="edu__school">UNINTER</p>
-            <span class="edu__status edu__status--done">Concluído</span>
+            <span class="edu__status edu__status--done" data-i18n="edu.done">Concluído</span>
           </div>
         </div>
 
@@ -146,9 +152,9 @@
           <div class="edu__icon">💻</div>
           <div class="edu__info">
             <p class="edu__period">2012 — 2015</p>
-            <h3 class="edu__degree">Técnico em Informática</h3>
+            <h3 class="edu__degree" data-i18n="edu.deg3">Técnico em Informática</h3>
             <p class="edu__school">IFBA</p>
-            <span class="edu__status edu__status--done">Concluído</span>
+            <span class="edu__status edu__status--done" data-i18n="edu.done">Concluído</span>
           </div>
         </div>
 
@@ -161,12 +167,12 @@
     <div class="container">
       <div class="section__header">
         <span class="section__number">04</span>
-        <h2 class="section__title">Habilidades</h2>
+        <h2 class="section__title" data-i18n="skills.title">Habilidades</h2>
       </div>
       <div class="skills__grid">
 
         <div class="skills__group">
-          <h3 class="skills__group-title">Tecnologias</h3>
+          <h3 class="skills__group-title" data-i18n="skills.tech">Tecnologias</h3>
           <div class="skills__tags">
             <span class="tag tag--tech">Java</span>
             <span class="tag tag--tech">Node.js</span>
@@ -176,7 +182,7 @@
         </div>
 
         <div class="skills__group">
-          <h3 class="skills__group-title">Ferramentas</h3>
+          <h3 class="skills__group-title" data-i18n="skills.tools">Ferramentas</h3>
           <div class="skills__tags">
             <span class="tag tag--tool">Git</span>
             <span class="tag tag--tool">Photoshop</span>
@@ -186,13 +192,13 @@
         </div>
 
         <div class="skills__group">
-          <h3 class="skills__group-title">Soft Skills</h3>
+          <h3 class="skills__group-title" data-i18n="skills.soft">Soft Skills</h3>
           <div class="skills__tags">
-            <span class="tag tag--soft">Comunicação clara</span>
-            <span class="tag tag--soft">Resolução de problemas</span>
-            <span class="tag tag--soft">Pensamento analítico</span>
-            <span class="tag tag--soft">Trabalho em equipe</span>
-            <span class="tag tag--soft">Proatividade</span>
+            <span class="tag tag--soft" data-i18n="skills.soft1">Comunicação clara</span>
+            <span class="tag tag--soft" data-i18n="skills.soft2">Resolução de problemas</span>
+            <span class="tag tag--soft" data-i18n="skills.soft3">Pensamento analítico</span>
+            <span class="tag tag--soft" data-i18n="skills.soft4">Trabalho em equipe</span>
+            <span class="tag tag--soft" data-i18n="skills.soft5">Proatividade</span>
           </div>
         </div>
 
@@ -205,7 +211,7 @@
     <div class="container">
       <div class="section__header">
         <span class="section__number">05</span>
-        <h2 class="section__title">Projetos</h2>
+        <h2 class="section__title" data-i18n="proj.title">Projetos</h2>
       </div>
       <div class="projects__grid">
 
@@ -218,18 +224,17 @@
               </a>
             </div>
           </div>
-          <h3 class="project__title">Jogos em Scratch</h3>
-          <p class="project__desc">Desenvolvimento de jogos utilizando lógica de programação em ambiente visual (low-code), com foco em aprendizado e interatividade.</p>
+          <h3 class="project__title" data-i18n="proj.p1.title">Jogos em Scratch</h3>
+          <p class="project__desc" data-i18n="proj.p1.desc">Desenvolvimento de jogos utilizando lógica de programação em ambiente visual (low-code), com foco em aprendizado e interatividade.</p>
           <div class="project__tags">
             <span class="tag tag--project">Scratch</span>
-            <span class="tag tag--project">Lógica</span>
+            <span class="tag tag--project" data-i18n="proj.p1.tag1">Lógica</span>
             <span class="tag tag--project">Low-code</span>
           </div>
         </div>
 
-        <!-- Card placeholder para futuros projetos -->
         <div class="project__card project__card--ghost">
-          <div class="project__ghost-text">Mais projetos em breve…</div>
+          <div class="project__ghost-text" data-i18n="proj.soon">Mais projetos em breve…</div>
         </div>
 
       </div>
@@ -241,9 +246,9 @@
     <div class="container">
       <div class="section__header">
         <span class="section__number">06</span>
-        <h2 class="section__title">Contato</h2>
+        <h2 class="section__title" data-i18n="contact.title">Contato</h2>
       </div>
-      <p class="contact__lead">Vamos conversar? Estou disponível para oportunidades em desenvolvimento back-end e full stack.</p>
+      <p class="contact__lead" data-i18n="contact.lead">Vamos conversar? Estou disponível para oportunidades em desenvolvimento back-end e full stack.</p>
       <div class="contact__links">
 
         <a href="https://wa.me/5531998443453" target="_blank" rel="noopener" class="contact__card contact__card--whatsapp">
@@ -286,8 +291,8 @@
   <!-- FOOTER -->
   <footer class="footer">
     <div class="container">
-      <p>© 2025 Carlos Lavigne — Desenvolvedor de Software</p>
-      <p class="footer__sub">Feito com cuidado e muito café ☕</p>
+      <p data-i18n="footer.copy">© 2025 Carlos Lavigne — Desenvolvedor de Software</p>
+      <p class="footer__sub" data-i18n="footer.sub">Feito com cuidado e muito café ☕</p>
     </div>
   </footer>
 

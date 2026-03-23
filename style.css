@@ -127,6 +127,41 @@ body {
   transform: translateY(-1px);
 }
 
+.nav__right {
+  display: flex;
+  align-items: center;
+  gap: .75rem;
+}
+
+.lang-toggle {
+  display: flex;
+  align-items: center;
+  gap: .4rem;
+  background: var(--clr-surface);
+  border: 1.5px solid var(--clr-line);
+  border-radius: 100px;
+  padding: .3rem .8rem;
+  cursor: pointer;
+  font-family: var(--font-mono);
+  font-size: .75rem;
+  font-weight: 500;
+  color: var(--clr-text);
+  letter-spacing: .06em;
+  transition: all .2s;
+  white-space: nowrap;
+}
+
+.lang-toggle:hover {
+  border-color: var(--clr-accent);
+  color: var(--clr-accent);
+  transform: translateY(-1px);
+}
+
+.lang-toggle__flag {
+  font-size: .9rem;
+  line-height: 1;
+}
+
 .nav__hamburger {
   display: none;
   flex-direction: column;
