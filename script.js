@@ -29,8 +29,7 @@ const translations = {
 
     // EXPERIENCE
     'exp.title':       'Experiência',
-    'exp.job1.period': '2024 — Atual',
-    'exp.job1.badge':  'Atual',
+    'exp.job1.period': '2024 — Dez/2025',
     'exp.job1.role':   'Analista de Suporte Técnico Bilíngue',
     'exp.job1.desc':   'Atuo no suporte técnico para uma plataforma de hospedagens, auxiliando usuários na resolução de problemas, análise de sistemas e comunicação eficiente em inglês e português.',
     'exp.job2.role':   'Estagiário em Desenvolvimento de Software',
@@ -101,8 +100,7 @@ const translations = {
 
     // EXPERIENCE
     'exp.title':       'Experience',
-    'exp.job1.period': '2024 — Present',
-    'exp.job1.badge':  'Current',
+    'exp.job1.period': '2024 — Dec/2025',
     'exp.job1.role':   'Bilingual Technical Support Analyst',
     'exp.job1.desc':   'Working in technical support for a hosting platform, assisting users with troubleshooting, system analysis, and efficient communication in both English and Portuguese.',
     'exp.job2.role':   'Software Development Intern',
