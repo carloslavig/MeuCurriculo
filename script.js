@@ -11,6 +11,7 @@ const translations = {
     'nav.experience': 'Experiência',
     'nav.education':  'Educação',
     'nav.projects':   'Projetos',
+    'nav.languages':  'Idiomas',
     'nav.contact':    'Contato',
 
     // HERO
@@ -54,6 +55,17 @@ const translations = {
     'skills.soft4': 'Trabalho em equipe',
     'skills.soft5': 'Proatividade',
 
+    // LANGUAGES
+    'lang.title':    'Idiomas',
+    'lang.pt.name':  'Português',
+    'lang.pt.level': 'Nativo',
+    'lang.en.name':  'Inglês',
+    'lang.en.level': 'Avançado',
+    'lang.es.name':  'Espanhol',
+    'lang.es.level': 'Básico',
+    'lang.fr.name':  'Francês',
+    'lang.fr.level': 'Iniciante',
+
     // PROJECTS
     'proj.title':    'Projetos',
     'proj.p1.title': 'Segurança Digital',
@@ -82,6 +94,7 @@ const translations = {
     'nav.experience': 'Experience',
     'nav.education':  'Education',
     'nav.projects':   'Projects',
+    'nav.languages':  'Languages',
     'nav.contact':    'Contact',
 
     // HERO
@@ -124,6 +137,17 @@ const translations = {
     'skills.soft3': 'Analytical thinking',
     'skills.soft4': 'Teamwork',
     'skills.soft5': 'Proactivity',
+
+    // LANGUAGES
+    'lang.title':    'Languages',
+    'lang.pt.name':  'Portuguese',
+    'lang.pt.level': 'Native',
+    'lang.en.name':  'English',
+    'lang.en.level': 'Advanced',
+    'lang.es.name':  'Spanish',
+    'lang.es.level': 'Basic',
+    'lang.fr.name':  'French',
+    'lang.fr.level': 'Beginner',
 
     // PROJECTS
     'proj.title':    'Projects',
@@ -209,6 +233,19 @@ document.addEventListener('DOMContentLoaded', () => {
   navLinks.querySelectorAll('a').forEach(link => {
     link.addEventListener('click', () => navLinks.classList.remove('open'));
   });
+
+  // --- LANGUAGE BARS ANIMATION ---
+  const langItems = document.querySelectorAll('.lang__item');
+  const langObserver = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('lang--visible');
+        langObserver.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.3 });
+
+  langItems.forEach(el => langObserver.observe(el));
 
   // --- SCROLL REVEAL ---
   const revealEls = document.querySelectorAll(
